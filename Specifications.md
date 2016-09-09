@@ -33,3 +33,9 @@ the program should only attempt to produce a single output file per instrument i
 the program should only attempt to produce a single output file per instrument in the list of instruments specified and it should indicated which of the supplied instruments were not found, the program should still indicate successful completion.
 
 ***
+
+**When running eoddatatolean with both source and destination directory command line arguments specified and a source file extension is specified**
+
+the program should attempt to scan for source files using the specified extension only.
+
+***
